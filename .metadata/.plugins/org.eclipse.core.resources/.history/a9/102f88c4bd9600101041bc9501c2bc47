@@ -1,0 +1,19 @@
+package com.user.serviceImpl;
+
+import java.util.List;
+
+import org.springframework.stereotype.Service;
+
+import com.user.model.Product;
+import com.user.service.UserFeignClientService;
+
+@Service
+public class UserFeignClientServiceImpl implements UserFeignClientService{
+
+	@Override
+	public List<Product> getAllProducts() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

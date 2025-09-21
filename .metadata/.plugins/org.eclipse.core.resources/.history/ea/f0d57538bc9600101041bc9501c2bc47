@@ -1,0 +1,15 @@
+package com.product.serviceImpl;
+
+import org.springframework.stereotype.Service;
+
+import com.product.service.ProductService;
+
+@Service
+public class ProductServiceImpl implements ProductService {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

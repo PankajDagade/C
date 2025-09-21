@@ -1,0 +1,18 @@
+package com.product.controller;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
+
+import com.product.service.ProductService;
+
+public class ProductController {
+	
+	
+	@Autowired private ProductService productService;
+	
+	public ResponseEntity<List<Product>> getAllProducts()
+	{
+		pro
+	}
+
+}

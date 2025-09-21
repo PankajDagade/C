@@ -1,0 +1,8 @@
+package com.user.serviceImpl;
+
+import org.springframework.stereotype.Service;
+
+@Service
+public class UserFeignClientServiceImpl extends UserFeignClientService{
+
+}
